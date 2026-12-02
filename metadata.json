@@ -1,0 +1,6 @@
+{
+  "name": "WhiteHat Agency",
+  "description": "Permission-first website security review portal with verified authorization, manual USDT TRC20 settlement controls, and audited report delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
